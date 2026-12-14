@@ -22,6 +22,7 @@ wheel==0.48.0
 pymongo[srv]==3.12
 pymongo
 certifi
+dotenv
 
 
 # -e .
