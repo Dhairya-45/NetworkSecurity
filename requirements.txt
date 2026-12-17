@@ -23,6 +23,8 @@ pymongo[srv]==3.12
 pymongo
 certifi
 dotenv
+pyaml
+PyYAML
 
 
 # -e .
